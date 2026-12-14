@@ -1,0 +1,10 @@
+col,domain_anom,iqr_anom,z_anom,min,max
+Solar Radiation (MJ/m2),0,641,85,0.0,3.52
+Wind speed (m/s),0,161,63,0.0,7.4
+Rented Bike Count,0,158,67,0.0,3556.0
+Humidity(%),0,0,0,0.0,98.0
+Temperature(°C),0,0,0,-17.8,39.4
+Dew point temperature(°C),0,0,0,-30.6,27.2
+Visibility (10m),0,0,0,27.0,2000.0
+Rainfall(mm),0,0,94,0.0,35.0
+Snowfall (cm),0,0,173,0.0,8.8

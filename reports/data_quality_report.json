@@ -1,0 +1,132 @@
+{
+  "raw_path": "..\\data\\raw\\SeoulBikeData.csv",
+  "raw_sha256": "373339b71a8935d69e9af0abf26a70744632119862eeb3919efb389a7b749c60",
+  "raw_shape": [
+    8760,
+    14
+  ],
+  "duplicates": 0,
+  "missing_total": 0,
+  "humidity_zero_count": 17,
+  "humidity_zero_pct": 0.19,
+  "humidity_zero_by_fd": {
+    "false": {
+      "No": 295,
+      "Yes": 8448
+    },
+    "true": {
+      "No": 0,
+      "Yes": 17
+    }
+  },
+  "anomalies": [
+    {
+      "col": "Solar Radiation (MJ/m2)",
+      "domain_anom": 0,
+      "iqr_anom": 641,
+      "z_anom": 85,
+      "min": 0.0,
+      "max": 3.52
+    },
+    {
+      "col": "Wind speed (m/s)",
+      "domain_anom": 0,
+      "iqr_anom": 161,
+      "z_anom": 63,
+      "min": 0.0,
+      "max": 7.4
+    },
+    {
+      "col": "Rented Bike Count",
+      "domain_anom": 0,
+      "iqr_anom": 158,
+      "z_anom": 67,
+      "min": 0.0,
+      "max": 3556.0
+    },
+    {
+      "col": "Humidity(%)",
+      "domain_anom": 0,
+      "iqr_anom": 0,
+      "z_anom": 0,
+      "min": 0.0,
+      "max": 98.0
+    },
+    {
+      "col": "Temperature(°C)",
+      "domain_anom": 0,
+      "iqr_anom": 0,
+      "z_anom": 0,
+      "min": -17.8,
+      "max": 39.4
+    },
+    {
+      "col": "Dew point temperature(°C)",
+      "domain_anom": 0,
+      "iqr_anom": 0,
+      "z_anom": 0,
+      "min": -30.6,
+      "max": 27.2
+    },
+    {
+      "col": "Visibility (10m)",
+      "domain_anom": 0,
+      "iqr_anom": 0,
+      "z_anom": 0,
+      "min": 27.0,
+      "max": 2000.0
+    },
+    {
+      "col": "Rainfall(mm)",
+      "domain_anom": 0,
+      "iqr_anom": 0,
+      "z_anom": 94,
+      "min": 0.0,
+      "max": 35.0
+    },
+    {
+      "col": "Snowfall (cm)",
+      "domain_anom": 0,
+      "iqr_anom": 0,
+      "z_anom": 173,
+      "min": 0.0,
+      "max": 8.8
+    }
+  ],
+  "phik_pairs_gt_08": [
+    {
+      "feature_a": "Humidity(%)",
+      "feature_b": "humidity_zero_flag",
+      "phik": 1.0
+    },
+    {
+      "feature_a": "Temperature(°C)",
+      "feature_b": "Dew point temperature(°C)",
+      "phik": 0.8934485570720944
+    },
+    {
+      "feature_a": "Temperature(°C)",
+      "feature_b": "Seasons",
+      "phik": 0.8134397837084744
+    }
+  ],
+  "vif_gt_5": [
+    "Dew point temperature(°C)",
+    "Temperature(°C)",
+    "Humidity(%)"
+  ],
+  "vif_gt_10": [
+    "Dew point temperature(°C)",
+    "Temperature(°C)",
+    "Humidity(%)"
+  ],
+  "functioning_day_no": 295,
+  "artifacts": [
+    "..\\data\\processed\\SeoulBikeData_clean.csv",
+    "..\\reports\\anomalies_report.csv",
+    "..\\reports\\distribution_stats.csv",
+    "..\\reports\\phik_matrix.csv",
+    "..\\reports\\phik_top_pairs.csv",
+    "..\\reports\\vif.csv"
+  ]
+}
